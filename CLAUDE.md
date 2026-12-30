@@ -18,6 +18,7 @@ A beta app: the mystery game as React web views, for one person against bots. It
 - No game rules here. The engine decides every move, and the core says what happened. When the app needs a fact that the core does not give, do not work it out here: see below.
 - Never show or log `game.session`: it holds every hidden set.
 - Write short, plain English in code, comments, documents and pull requests.
+- Read `src/CLAUDE.md` before writing or reviewing React code: how a view plays the game, meets its host and is tested.
 
 ## When something is missing or wrong
 
