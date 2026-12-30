@@ -1,0 +1,58 @@
+/*
+ * The look of every view, on the element that holds them: nothing here
+ * reaches the page around it.
+ *
+ * Small first: the plain rules are for a phone. A wider view only adds rules,
+ * with "@container mystery-game (min-width: …)", at 48rem (768px) and 75rem
+ * (1200px). They follow the space the view gets, not the window, so the views
+ * also fit in a panel.
+ */
+.theme {
+  color-scheme: light dark;
+  --paper: light-dark(#f2f5f7, #10171e);
+  --surface: light-dark(#ffffff, #1a242e);
+  --line: light-dark(#c9d3db, #32414f);
+  --ink: light-dark(#15202a, #e9eff4);
+  --ink-soft: light-dark(#4a5b69, #a6b5c2);
+  --accent: light-dark(#0b655e, #63cdbf);
+  --on-accent: light-dark(#ffffff, #0c1a19);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2.5rem;
+  --radius: 0.625rem;
+  /* The smallest size of anything to tap. */
+  --touch: 2.75rem;
+
+  --font-title: ui-serif, "Iowan Old Style", Georgia, serif;
+  --font-text: system-ui, sans-serif;
+
+  container: mystery-game / inline-size;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  /* A phone's notch and home bar never cover a view. */
+  padding: max(var(--space-3), env(safe-area-inset-top))
+    max(var(--space-3), env(safe-area-inset-right))
+    max(var(--space-3), env(safe-area-inset-bottom))
+    max(var(--space-3), env(safe-area-inset-left));
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-text);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.theme *,
+.theme *::before,
+.theme *::after {
+  box-sizing: border-box;
+}
+
+.theme :focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}

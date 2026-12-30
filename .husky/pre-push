@@ -1,0 +1,3 @@
+# The end-to-end tests are slower and need Chromium, so they run on push.
+unset $(git rev-parse --local-env-vars)
+npm run test:e2e

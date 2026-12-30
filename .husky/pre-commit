@@ -1,0 +1,9 @@
+# Blocks the commit unless the staged code is formatted and lint-clean, the
+# types are correct, no code is duplicated, and every unit test passes.
+npx lint-staged
+# In a linked worktree git points these variables at the repository, and a
+# tool that runs git would then change this one.
+unset $(git rev-parse --local-env-vars)
+npm run typecheck
+npm run duplicates
+npm test
