@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+.DS_Store
+Thumbs.db
+test-results/
+playwright-report/
+results/
+
+# Personal Claude Code files
+.claude/settings.local.json
+.claude/worktrees/

@@ -1,0 +1,4 @@
+[submodule "client-demo"]
+	path = client-demo
+	url = https://github.com/RegularNormalDev/mystery-game-client-demo-js.git
+	branch = main

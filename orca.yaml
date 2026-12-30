@@ -1,0 +1,6 @@
+# Orca runs this in every new worktree, which starts without the client and
+# without packages. The client brings the engine.
+scripts:
+  setup: |
+    git submodule update --init --recursive &&
+    if [ -f package.json ]; then npm ci; fi
