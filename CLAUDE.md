@@ -13,6 +13,16 @@ A beta app: the mystery game as React web views, for one person against bots. It
 - `client-demo/` is read-only. Never change a file in it.
 - The recorded commit moves only on purpose, in its own commit, to a commit of the client's `main`.
 
+## The design link
+
+`design/` is a git submodule of `RegularNormalDev/mystery-game-design` that follows its `main` branch. It says how the game looks, for any app and any framework.
+
+- Read `design/README.md`, then the `screen.md` and the picture of a screen, before you build it.
+- Build only screens that are in `design/`. Do not invent a look.
+- The canvas files are HTML, but only a reference: never import or copy their code.
+- Take colours, fonts and spacing from `design/tokens.json`, turned into CSS here. Never type such a value by hand.
+- `design/` is read-only. The recorded commit moves only on purpose, in its own commit, to a commit of the design's `main`.
+
 ## Rules
 
 - No game rules here. The engine decides every move, and the core says what happened. When the app needs a fact that the core does not give, do not work it out here: see below.
@@ -25,6 +35,7 @@ Stop, open an issue in the repository that must change, and tell the user. Never
 
 | Problem | Repository |
 |---|---|
+| A design is unclear or misses a state | `mystery-game-design` |
 | The core lacks something or is wrong | `mystery-game-client-demo-js` |
 | The engine plays a rule wrongly | `mystery-game-engine-js` |
 | A rule is missing, ambiguous or contradictory | `mystery-game-prototype`, with the label `loophole` |

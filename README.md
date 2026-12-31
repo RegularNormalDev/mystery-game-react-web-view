@@ -11,6 +11,7 @@ It is a beta app. The rules of the game are not here: [`client-demo/`](https://g
 | [mystery-game-prototype](https://github.com/RegularNormalDev/mystery-game-prototype) | Every rule, as pseudocode |
 | [mystery-game-engine-js](https://github.com/RegularNormalDev/mystery-game-engine-js) | The rules in TypeScript |
 | [mystery-game-client-demo-js](https://github.com/RegularNormalDev/mystery-game-client-demo-js) | The core that apps build on |
+| [mystery-game-design](https://github.com/RegularNormalDev/mystery-game-design) | How every screen looks |
 | [mystery-game](https://github.com/RegularNormalDev/mystery-game) | All of them together, with their Docker sandboxes |
 
 ## Get the code
