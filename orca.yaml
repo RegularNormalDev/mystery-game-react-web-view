@@ -1,5 +1,5 @@
-# Orca runs this in every new worktree, which starts without the client and
-# without packages. The client brings the engine.
+# Orca runs this in every new worktree, which starts without the client, the
+# design and packages. The client brings the engine.
 scripts:
   setup: |
     git submodule update --init --recursive &&

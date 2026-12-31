@@ -2,3 +2,7 @@
 	path = client-demo
 	url = https://github.com/RegularNormalDev/mystery-game-client-demo-js.git
 	branch = main
+[submodule "design"]
+	path = design
+	url = https://github.com/RegularNormalDev/mystery-game-design.git
+	branch = main
